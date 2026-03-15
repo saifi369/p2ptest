@@ -1,0 +1,23 @@
+*.iml
+.gradle
+.idea
+.DS_Store
+build
+captures
+local.properties
+*.apk
+*.aab
+*.hprof
+.cxx
+*.keystore
+*.jks
+
+# Xcode
+iosApp/iosApp.xcodeproj/project.xcworkspace/
+iosApp/iosApp.xcodeproj/xcuserdata/
+
+# Kotlin/Native
+*.konan
+
+# Claude
+.claude/settings.local.json
